@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nikkah &amp; Walima Invitation | Md. Sikandar &amp; Soniya Hussain</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri&family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fdf8f2;--ivory:#fffdf9;--gold:#c59b48;--gold-l:#e6ce9a;--gold-d:#8c6623;--rose:#7a1f3d;--ink:#3d3122;--muted:#6e5d49;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+body{background:#e9e2d6;color:var(--ink);font-family:'Cormorant Garamond',Georgia,serif;display:flex;justify-content:center;min-height:100%;overflow-x:hidden}
+body.locked{overflow:hidden}
+.app{width:100%;max-width:430px;background:var(--bg);position:relative;box-shadow:0 20px 60px rgba(0,0,0,.18);overflow-x:hidden}
+#petals{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:50;max-width:430px;margin:0 auto}
+.pt{position:absolute;top:-30px;width:12px;height:16px;border-radius:70% 0 70% 0;opacity:.75;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(var(--dx),110vh) rotate(540deg)}}
+
+/* Envelope */
+#env{position:fixed;inset:0;margin:0 auto;width:100%;max-width:430px;height:100%;z-index:1000;display:flex;align-items:center;justify-content:center;background:#f5efe6;overflow:hidden;perspective:900px;transition:opacity 1s,visibility 1s}
+#env.done{opacity:0;visibility:hidden;pointer-events:none}
+.lace{position:absolute;inset:0;background:radial-gradient(circle,#fff,#ebe1d2)}
+.lace::after{content:"";position:absolute;inset:0;background:repeating-radial-gradient(circle,transparent 0 14px,rgba(197,155,72,.07) 14px 15px)}
+.flap{position:absolute;inset:0;transition:transform 1.2s cubic-bezier(.4,0,.2,1);filter:drop-shadow(0 6px 14px rgba(130,105,70,.18))}
+.f-top{background:linear-gradient(180deg,#faf6ef,#ede4d5);clip-path:polygon(0 0,100% 0,50% 53%);z-index:4;transform-origin:top}
+.f-left{background:linear-gradient(90deg,#f6f0e6,#ebe1d1);clip-path:polygon(0 0,52% 50%,0 100%);z-index:3}
+.f-right{background:linear-gradient(270deg,#f6f0e6,#ebe1d1);clip-path:polygon(100% 0,48% 50%,100% 100%);z-index:3}
+.f-bottom{background:linear-gradient(0deg,#f8f3eb,#ece2d2);clip-path:polygon(0 100%,50% 47%,100% 100%);z-index:2}
+.glow{position:absolute;width:200px;height:200px;background:radial-gradient(circle,rgba(255,215,120,.95),rgba(230,190,110,.4) 45%,transparent 70%);z-index:1;opacity:0;transform:scale(.5);transition:all .9s}
+#env.opening .glow{opacity:1;transform:scale(3)}
+#env.opening .f-top{transform:rotateX(180deg)}
+#env.opening .f-left{transform:translateX(-100%)}
+#env.opening .f-right{transform:translateX(100%)}
+#env.opening .f-bottom{transform:translateY(100%)}
+.seal-wrap{position:relative;z-index:10;display:flex;flex-direction:column;align-items:center;background:none;border:0;cursor:pointer;transition:transform .5s,opacity .5s}
+#env.opening .seal-wrap{transform:scale(1.25);opacity:0}
+.seal{width:106px;height:106px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fffdf9,#f2e8d7 60%,#dfd0b8);box-shadow:0 10px 25px rgba(120,95,60,.28),inset 0 2px 5px #fff,inset 0 -4px 8px rgba(165,138,98,.35),0 0 0 6px rgba(246,239,228,.75);display:flex;align-items:center;justify-content:center;position:relative;animation:pulse 2.4s infinite}
+.seal::before{content:"";position:absolute;inset:8px;border-radius:50%;border:1.5px solid var(--gold)}
+.mono{font-family:'Great Vibes',cursive;font-size:34px;color:var(--gold-d);white-space:nowrap}
+.hint{margin-top:18px;font-family:'Cinzel',serif;font-size:11px;letter-spacing:3px;color:var(--gold-d);background:rgba(255,252,246,.85);padding:6px 14px;border-radius:20px;border:1px solid rgba(197,155,72,.3)}
+@keyframes pulse{50%{box-shadow:0 12px 32px rgba(212,168,83,.55),inset 0 2px 5px #fff,0 0 0 9px rgba(255,244,220,.9)}}
+
+#card{opacity:0;transition:opacity 1s .2s}
+#card.show{opacity:1}
+.hero{padding:26px 18px;background:radial-gradient(circle at 50% 30%,#fff6e1,#f6e4dc)}
+.arch{min-height:calc(100dvh - 52px);border:2px solid var(--gold);border-radius:210px 210px 24px 24px;padding:56px 18px 28px;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center;background:linear-gradient(180deg,#ffeed0,#fff9ec 38%,#f8e8dc);box-shadow:inset 0 0 35px rgba(197,155,72,.22)}
+.arch::before{content:"";position:absolute;inset:7px;border:1px solid rgba(197,155,72,.55);border-radius:204px 204px 18px 18px;pointer-events:none}
+.lamp{position:absolute;top:70px;width:30px;transform-origin:top;animation:sway 3.5s ease-in-out infinite alternate}
+.lamp.l{left:26px}.lamp.r{right:26px;animation-delay:1.2s}
+@keyframes sway{from{transform:rotate(-3deg)}to{transform:rotate(3deg)}}
+.bism{font-family:'Amiri',serif;font-size:23px;color:var(--gold-d);line-height:1.8}
+.it{font-style:italic;font-size:17px;color:var(--muted)}
+.cer{font-family:'Cinzel',serif;font-size:15px;font-weight:600;letter-spacing:3px;color:var(--gold-d);margin:4px 0 6px}
+.names h1{font-family:'Great Vibes',cursive;font-size:46px;font-weight:400;line-height:1.15;color:var(--gold-d)}
+.names .amp{font-family:'Great Vibes',cursive;font-size:30px;color:var(--gold);display:block}
+.mosque{width:100%;max-width:280px}
+.scrollhint{font-style:italic;font-size:15px;color:var(--gold-d);display:flex;flex-direction:column;align-items:center;animation:bob 2s infinite}
+@keyframes bob{50%{transform:translateY(5px)}}
+
+.sec{padding:42px 20px;text-align:center;border-bottom:1px solid rgba(197,155,72,.2)}
+.stitle{font-family:'Great Vibes',cursive;font-size:40px;font-weight:400;color:var(--gold-d)}
+.ssub{font-size:15px;color:var(--muted);margin:2px 0 20px}
+.cap{font-family:'Cinzel',serif;font-size:11px;letter-spacing:2px;color:var(--gold);font-weight:700}
+
+/* Pull to reveal */
+.pull{max-width:300px;margin:0 auto;position:relative;touch-action:none}
+.rod{height:14px;border-radius:7px;background:linear-gradient(180deg,#e8cf8e,#b78a35 55%,#8c6623);box-shadow:0 3px 8px rgba(140,102,35,.35);position:relative;z-index:2}
+.paper{height:0;overflow:hidden;background:linear-gradient(180deg,#fffdf9,#faf0e4);border-left:1.5px solid var(--gold-l);border-right:1.5px solid var(--gold-l);margin:0 12px;transition:height .45s cubic-bezier(.3,.8,.3,1)}
+.paper.drag{transition:none}
+.pc{height:200px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+.pc .day{font-family:'Cinzel',serif;font-size:56px;font-weight:700;color:var(--gold-d);line-height:1}
+.pc .mo{font-family:'Great Vibes',cursive;font-size:38px;color:var(--rose)}
+.pc .yr{font-family:'Cinzel',serif;letter-spacing:4px;color:var(--muted)}
+#rod2{cursor:grab}
+.tas{width:2px;height:26px;background:var(--gold);margin:0 auto;position:relative}
+.tas::after{content:"";position:absolute;left:-6px;bottom:-14px;width:14px;height:16px;border-radius:3px 3px 8px 8px;background:var(--rose)}
+#pstat{margin-top:34px;font-style:italic;font-size:15px;color:var(--gold-d)}
+
+/* Countdown */
+.cd{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;max-width:340px;margin:0 auto 18px}
+.cb{background:var(--ivory);border:1px solid rgba(197,155,72,.4);border-radius:12px;padding:12px 4px}
+.cn{font-family:'Cinzel',serif;font-size:24px;font-weight:700;color:var(--gold-d)}
+.cl{font-size:13px;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,#c59b48,#9b7329);color:#fff;text-decoration:none;font-family:'Cinzel',serif;font-size:12px;letter-spacing:1.5px;padding:12px 20px;border:0;border-radius:25px;box-shadow:0 6px 16px rgba(155,115,41,.3);cursor:pointer}
+.btn.o{background:var(--ivory);color:var(--gold-d);border:1.5px solid var(--gold);box-shadow:none;font-weight:700}
+
+/* Invitation arch */
+.formal{border:1.5px solid var(--gold);border-radius:180px 180px 20px 20px;padding:48px 18px 34px;background:linear-gradient(180deg,var(--ivory),#faf3e6);position:relative}
+.formal::before{content:"";position:absolute;inset:6px;border:1px solid rgba(197,155,72,.4);border-radius:174px 174px 15px 15px;pointer-events:none}
+.lead{font-family:'Cinzel',serif;font-size:12px;letter-spacing:1.5px;color:var(--muted);line-height:1.7;margin:8px 0 12px}
+.small{font-size:15px;color:var(--muted);line-height:1.45;max-width:290px;margin:0 auto}
+.pname{font-family:'Great Vibes',cursive;font-size:42px;color:var(--gold-d);line-height:1.1;margin:8px 0 2px}
+.with{font-family:'Great Vibes',cursive;font-size:28px;color:var(--gold);margin:10px 0 2px}
+.note{margin-top:20px;padding-top:14px;border-top:1px dashed rgba(197,155,72,.45);font-style:italic;font-size:16px;color:var(--gold-d)}
+
+/* Festivities carousel */
+.car{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 14% 18px;margin:0 -20px;scrollbar-width:none}
+.car::-webkit-scrollbar{display:none}
+.fc{flex:0 0 100%;scroll-snap-align:center;border-radius:22px;background:var(--ivory);box-shadow:0 10px 28px rgba(90,50,40,.18);overflow:hidden;text-align:center;transition:transform .3s,opacity .3s;opacity:.65;transform:scale(.94)}
+.fc.on{opacity:1;transform:none}
+.fh{padding:22px 10px 30px;color:#fff;display:flex;flex-direction:column;align-items:center;gap:8px}
+.fh .ic{width:56px;height:56px;border-radius:50%;background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.6);display:flex;align-items:center;justify-content:center}
+.fh .dt{font-family:'Cinzel',serif;font-size:11px;letter-spacing:1.5px}
+.fb{padding:14px 14px 16px;margin-top:-14px;background:var(--ivory);border-radius:18px 18px 0 0;position:relative}
+.fn{font-family:'Great Vibes',cursive;font-size:32px;color:var(--rose);line-height:1.1}
+.ft{font-family:'Cinzel',serif;font-size:13px;font-weight:700;margin:4px 0 2px}
+.fv{font-size:15px;color:var(--muted);line-height:1.35}
+.dc{margin-top:10px;background:#f9f2e4;border-radius:12px;padding:8px 10px;font-size:14px;text-align:left;display:flex;gap:8px;align-items:center}
+.dc i{width:16px;height:16px;border-radius:50%;flex:none;border:1px solid var(--gold-l)}
+.dots{display:flex;justify-content:center;gap:6px}
+.dots b{width:7px;height:7px;border-radius:50%;background:var(--gold-l);transition:all .3s}
+.dots b.on{background:var(--gold-d);width:20px;border-radius:4px}
+
+/* Venues */
+.venue{background:var(--ivory);border:1.5px solid rgba(197,155,72,.45);border-radius:18px;padding:22px 16px;margin-bottom:18px;box-shadow:0 8px 24px rgba(140,102,35,.08)}
+.venue:last-child{margin-bottom:0}
+.vn{font-family:'Cinzel',serif;font-size:19px;font-weight:700;color:var(--gold-d);margin:6px 0 4px}
+.va{font-size:16px;color:var(--muted);line-height:1.45;margin-bottom:14px}
+.row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+
+.rsvp{background:linear-gradient(180deg,var(--ivory),#f7efe0);border:1.5px solid var(--gold-l);border-radius:20px;padding:28px 18px}
+.rn{font-size:17px;font-weight:600;line-height:1.7;margin:10px 0 6px}
+.comp{margin-top:18px;padding-top:18px;border-top:1px solid rgba(197,155,72,.35)}
+.host{font-family:'Cinzel',serif;font-size:15px;font-weight:700;color:var(--gold-d);margin:6px 0 4px}
+footer{padding:24px 16px 90px;text-align:center;font-size:14px;color:var(--muted)}
+#snd{position:fixed;bottom:calc(20px + env(safe-area-inset-bottom,0px));right:max(20px,calc(50vw - 195px));width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg,#d4af61,#9e762c);color:#fff;border:2px solid var(--ivory);box-shadow:0 6px 18px rgba(0,0,0,.22);cursor:pointer;z-index:900;font-size:18px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01s!important}}
+</style>
+</head>
+<body class="locked">
+<div class="app">
+<div id="petals" aria-hidden="true"></div>
+
+<div id="env">
+  <div class="lace"></div><div class="glow"></div>
+  <div class="flap f-bottom"></div><div class="flap f-left"></div><div class="flap f-right"></div><div class="flap f-top"></div>
+  <button class="seal-wrap" id="open" aria-label="Open invitation"><div class="seal"><span class="mono">S&amp;S</span></div><div class="hint">TAP SEAL TO OPEN</div></button>
+</div>
+
+<main id="card">
+  <section class="hero"><div class="arch">
+    <svg class="lamp l" viewBox="0 0 40 90" fill="none"><line x1="20" y1="0" x2="20" y2="24" stroke="#c59b48" stroke-width="1.5"/><path d="M12 28h16l4 14-4 24H12L8 42z" fill="rgba(243,198,105,.4)" stroke="#c59b48" stroke-width="1.5"/><circle cx="20" cy="48" r="5" fill="#f3c669"/><path d="M14 66l6 10 6-10" stroke="#c59b48" stroke-width="1.5"/></svg>
+    <svg class="lamp r" viewBox="0 0 40 90" fill="none"><line x1="20" y1="0" x2="20" y2="24" stroke="#c59b48" stroke-width="1.5"/><path d="M12 28h16l4 14-4 24H12L8 42z" fill="rgba(243,198,105,.4)" stroke="#c59b48" stroke-width="1.5"/><circle cx="20" cy="48" r="5" fill="#f3c669"/><path d="M14 66l6 10 6-10" stroke="#c59b48" stroke-width="1.5"/></svg>
+    <div><div class="bism">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</div><p class="it">Together with their families</p><h2 class="cer">NIKKAH CEREMONY</h2><p class="it">of</p></div>
+    <div class="names"><h1>Md. Sikandar</h1><span class="amp">&amp;</span><h1>Soniya Hussain</h1></div>
+    <svg class="mosque" viewBox="0 0 320 120" fill="none">
+      <path d="M20 115h280" stroke="#c59b48" stroke-width="1.5"/>
+      <rect x="42" y="45" width="10" height="70" fill="rgba(197,155,72,.18)" stroke="#c59b48"/><path d="M40 45q7-17 14 0z" fill="#c59b48"/>
+      <rect x="268" y="45" width="10" height="70" fill="rgba(197,155,72,.18)" stroke="#c59b48"/><path d="M266 45q7-17 14 0z" fill="#c59b48"/>
+      <path d="M75 75q23-33 46 0z" fill="rgba(197,155,72,.22)" stroke="#c59b48"/><rect x="75" y="75" width="46" height="40" fill="rgba(255,250,240,.6)" stroke="#c59b48"/>
+      <path d="M199 75q23-33 46 0z" fill="rgba(197,155,72,.22)" stroke="#c59b48"/><rect x="199" y="75" width="46" height="40" fill="rgba(255,250,240,.6)" stroke="#c59b48"/>
+      <path d="M122 65q38-53 76 0z" fill="rgba(197,155,72,.28)" stroke="#c59b48" stroke-width="1.5"/><line x1="160" y1="14" x2="160" y2="26" stroke="#c59b48" stroke-width="1.5"/>
+      <rect x="122" y="65" width="76" height="50" fill="rgba(255,252,245,.8)" stroke="#c59b48"/><path d="M148 115V88q12-12 24 0v27z" fill="rgba(197,155,72,.25)" stroke="#c59b48"/>
+    </svg>
+    <div class="scrollhint"><span>Scroll down</span><span>⌄</span></div>
+  </div></section>
+
+  <section class="sec">
+    <div class="cap">SAVE THE DATE</div>
+    <h2 class="stitle">Pull to Reveal</h2>
+    <p class="ssub">Drag the golden rod down</p>
+    <div class="pull">
+      <div class="rod"></div>
+      <div class="paper" id="paper"><div class="pc"><div class="cap">SUNDAY</div><div class="day">10</div><div class="mo">January</div><div class="yr">2027</div></div></div>
+      <div class="rod" id="rod2" role="button" tabindex="0" aria-label="Pull to reveal the date"></div>
+      <div class="tas"></div>
+    </div>
+    <p id="pstat">Sunday, 10th January 2027 · Insha Allah</p>
+  </section>
+
+  <section class="sec">
+    <h2 class="stitle">The Celebration Begins</h2>
+    <p class="ssub">Counting down to the Nikkah</p>
+    <div class="cd">
+      <div class="cb"><div class="cn" id="d">00</div><div class="cl">Days</div></div>
+      <div class="cb"><div class="cn" id="h">00</div><div class="cl">Hours</div></div>
+      <div class="cb"><div class="cn" id="m">00</div><div class="cl">Minutes</div></div>
+      <div class="cb"><div class="cn" id="s">00</div><div class="cl">Seconds</div></div>
+    </div>
+    <a class="btn o" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Nikkah+of+Md.+Sikandar+%26+Soniya+Hussain&dates=20270110T153000Z/20270110T183000Z&details=Nikkah+9%3A00+PM%2C+Dinner+9%3A30+PM.+Walima+on+13+Jan+2027+at+8%3A00+PM.&location=Israil+Banquet%2C+24F+G.+J.+Khan+Road%2C+Kolkata+700039">📅 Add to Calendar</a>
+  </section>
+
+  <section class="sec">
+    <div class="formal">
+      <div class="bism" style="font-size:20px">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</div>
+      <p class="lead">YOU ARE INVITED TO THE NIKKAH CEREMONY OF</p>
+      <p class="small" style="margin-bottom:6px">Mrs. &amp; Mr. Md. Salim &amp; Baby Begum<br>15A/1, G. J. Khan Road, Kolkata - 700 039<br>solicit the pleasure of your gracious presence and blessings on the auspicious occasion of the Nikkah ceremony of their beloved son</p>
+      <div class="pname">Md. Sikandar</div>
+      <p class="small">S/o. Md. Salim<br>15A/1, G. J. Khan Road, Kolkata - 700 039</p>
+      <div class="with">With</div>
+      <div class="pname">Soniya Hussain</div>
+      <p class="small">D/o. Sk. Ali Hussain<br>13/1A, G. J. Khan Road, Kolkata - 700 039</p>
+      <div class="note">“Insha Allah, to be solemnised as per programme”</div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="cap">SWIPE THROUGH THE CELEBRATIONS</div>
+    <h2 class="stitle">Wedding Festivities</h2>
+    <p class="ssub" style="margin-bottom:8px">Swipe to see every function</p>
+    <div class="car" id="car">
+      <div class="fc"><div class="fh" style="background:linear-gradient(160deg,#7a1f3d,#b5465f)"><div class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5"><path d="M3 21h18M5 21V9a7 7 0 0 1 14 0v12M9 21v-6a3 3 0 0 1 6 0v6"/></svg></div><div class="dt">SUN, 10 JAN 2027</div></div>
+        <div class="fb"><div class="fn">Departure of Barat</div><div class="ft">AT NIGHT</div><div class="fv">From G. J. Khan Road, Kolkata</div><div class="dc"><i style="background:#7a1f3d"></i>Dress code: Traditional &amp; ivory</div></div></div>
+      <div class="fc"><div class="fh" style="background:linear-gradient(160deg,#1f5a4a,#3f8f78)"><div class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5"><circle cx="9" cy="13" r="5"/><circle cx="15" cy="13" r="5"/><path d="M12 4l1.5 2.5L12 9l-1.5-2.5z"/></svg></div><div class="dt">SUN, 10 JAN · 9:00 PM</div></div>
+        <div class="fb"><div class="fn">Nikkah Ceremony</div><div class="ft">ISRAIL BANQUET</div><div class="fv">24F, G. J. Khan Road, Kolkata - 39</div><div class="dc"><i style="background:#1f5a4a"></i>Dress code: Traditional &amp; ivory</div></div></div>
+      <div class="fc"><div class="fh" style="background:linear-gradient(160deg,#b87a1c,#e0a93d)"><div class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5"><path d="M3 17h18M5 17a7 7 0 0 1 14 0M12 7v3M10 7h4"/></svg></div><div class="dt">SUN, 10 JAN · 9:30 PM</div></div>
+        <div class="fb"><div class="fn">Nikkah Dinner</div><div class="ft">ISRAIL BANQUET</div><div class="fv">24F, G. J. Khan Road, Kolkata - 39</div><div class="dc"><i style="background:#e0a93d"></i>Dress code: Traditional &amp; ivory</div></div></div>
+      <div class="fc"><div class="fh" style="background:linear-gradient(160deg,#4a1633,#8a2a55)"><div class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5"><path d="M12 2v3M8 7h8l2 5-2 7H8l-2-7zM9 19l3 3 3-3"/></svg></div><div class="dt">WED, 13 JAN · 8:00 PM ONWARDS</div></div>
+        <div class="fb"><div class="fn">Taam-e-Walima</div><div class="ft">HAJ HOUSE, PARK CIRCUS</div><div class="fv">Dr. Biresh Guha Street, Kolkata - 17</div><div class="dc"><i style="background:#8a2a55"></i>Dress code: Traditional &amp; ivory</div></div></div>
+    </div>
+    <div class="dots" id="dots"><b></b><b></b><b></b><b></b></div>
+  </section>
+
+  <section class="sec">
+    <div class="cap">LOCATION</div>
+    <h2 class="stitle">How to Reach</h2>
+    <p class="ssub">Venues and directions</p>
+    <div class="venue">
+      <div class="cap">NIKKAH &amp; DINNER · 10 JAN</div>
+      <div class="vn">Israil Banquet</div>
+      <p class="va">24F, G. J. Khan Road, Kolkata - 700 039</p>
+      <div class="row"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Israil+Banquet+24F+G+J+Khan+Road+Kolkata+700039">📍 Get Directions</a><button class="btn o" data-copy="Israil Banquet, 24F, G. J. Khan Road, Kolkata - 700 039">Copy Address</button></div>
+    </div>
+    <div class="venue">
+      <div class="cap">TAAM-E-WALIMA · 13 JAN</div>
+      <div class="vn">Haj House</div>
+      <p class="va">Dr. Biresh Guha Street, Park Circus, Kolkata - 700 017</p>
+      <div class="row"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Haj+House+Dr+Biresh+Guha+Street+Park+Circus+Kolkata+700017">📍 Get Directions</a><button class="btn o" data-copy="Haj House, Dr. Biresh Guha Street, Park Circus, Kolkata - 700 017">Copy Address</button></div>
+    </div>
+  </section>
+
+  <section class="sec" style="border-bottom:0">
+    <div class="rsvp">
+      <h2 class="stitle" style="font-size:36px">R.S.V.P.</h2>
+      <p class="rn">Jawed Azmi • Md. Hyder<br>Md. Farooque Hussain • Md. Murtaza (Rajesh)<br><em style="font-weight:400;color:var(--muted)">All relatives &amp; friends</em></p>
+      <div class="comp">
+        <div class="cap">WITH BEST COMPLIMENTS FROM</div>
+        <div class="host">Mrs. &amp; Mr. Md. Salim &amp; Baby Begum</div>
+        <p class="small" style="margin-bottom:12px">15A/1, G. J. Khan Road, Kolkata - 700 039</p>
+        <a class="btn o" href="tel:+918420450302">📞 +91 84204 50302</a>
+      </div>
+    </div>
+  </section>
+  <footer>Md. Sikandar &amp; Soniya Hussain • 10 &amp; 13 January 2027</footer>
+</main>
+<button id="snd" aria-label="Toggle chime">♫</button>
+</div>
+
+<script>
+var sound=true,$=function(i){return document.getElementById(i)};
+function chime(){
+  if(!sound)return;
+  try{var A=window.AudioContext||window.webkitAudioContext,c=new A();
+    [523.25,659.25,783.99,1046.5].forEach(function(f,i){
+      var o=c.createOscillator(),g=c.createGain(),t=c.currentTime+i*.14;
+      o.type='sine';o.frequency.value=f;g.gain.setValueAtTime(.06,t);g.gain.exponentialRampToValueAtTime(.0001,t+1.2);
+      o.connect(g);g.connect(c.destination);o.start(t);o.stop(t+1.25);});
+  }catch(e){}
+}
+$('snd').onclick=function(){sound=!sound;this.textContent=sound?'♫':'✕';chime();};
+
+/* Floating petals */
+(function(){
+  var cols=['#f4b6c2','#f9d5dc','#e8cf8e','#f7c7a8'],p=$('petals');
+  for(var i=0;i<14;i++){
+    var s=document.createElement('span');s.className='pt';
+    s.style.cssText='left:'+Math.random()*100+'%;background:'+cols[i%4]+';animation-duration:'+(9+Math.random()*9)+'s;animation-delay:-'+Math.random()*14+'s;--dx:'+(Math.random()*80-40)+'px';
+    p.appendChild(s);
+  }
+})();
+
+/* Envelope */
+$('open').onclick=function(){
+  var env=$('env');if(env.classList.contains('opening'))return;
+  env.classList.add('opening');chime();
+  setTimeout(function(){env.classList.add('done');$('card').classList.add('show');document.body.classList.remove('locked');},1100);
+};
+
+/* Pull to reveal */
+var paper=$('paper'),rod=$('rod2'),FULL=200,open=false,sy=0,base=0,drag=false,burst0=false;
+function setH(h){paper.style.height=h+'px';}
+function confetti(){
+  if(burst0)return;burst0=true;
+  var cols=['#f4b6c2','#e8cf8e','#c59b48','#b5465f','#fff'],r=rod.getBoundingClientRect();
+  for(var i=0;i<36;i++){
+    var s=document.createElement('span');
+    s.style.cssText='position:fixed;z-index:60;pointer-events:none;width:8px;height:10px;border-radius:2px;left:'+(r.left+r.width/2)+'px;top:'+r.top+'px;background:'+cols[i%5];
+    document.body.appendChild(s);
+    var a=s.animate([{transform:'translate(0,0) rotate(0)',opacity:1},{transform:'translate('+(Math.random()*260-130)+'px,'+(Math.random()*-200-20)+'px) rotate('+Math.random()*540+'deg)',opacity:1,offset:.4},{transform:'translate('+(Math.random()*300-150)+'px,260px) rotate(720deg)',opacity:0}],{duration:1800+Math.random()*800,easing:'ease-out'});
+    a.onfinish=(function(e){return function(){e.remove()}})(s);
+  }
+}
+function settle(o){open=o;setH(o?FULL:0);if(o){confetti();chime();}}
+rod.addEventListener('pointerdown',function(e){drag=true;sy=e.clientY;base=paper.offsetHeight;paper.classList.add('drag');rod.setPointerCapture(e.pointerId);});
+rod.addEventListener('pointermove',function(e){if(!drag)return;setH(Math.max(0,Math.min(FULL,base+e.clientY-sy)));});
+function end(){if(!drag)return;drag=false;paper.classList.remove('drag');var moved=paper.offsetHeight;settle(moved>FULL*.5);}
+rod.addEventListener('pointerup',function(e){if(Math.abs(e.clientY-sy)<4){drag=false;paper.classList.remove('drag');settle(!open);}else end();});
+rod.addEventListener('pointercancel',end);
+rod.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();settle(!open);}});
+
+/* Countdown: 10 Jan 2027, 9:00 pm IST */
+var target=new Date('2027-01-10T21:00:00+05:30').getTime();
+function tick(){
+  var d=target-Date.now(),ids=['d','h','m','s'];
+  if(d<=0){ids.forEach(function(i){$(i).textContent='00';});return;}
+  var v=[Math.floor(d/864e5),Math.floor(d%864e5/36e5),Math.floor(d%36e5/6e4),Math.floor(d%6e4/1e3)];
+  ids.forEach(function(i,k){$(i).textContent=String(v[k]).padStart(2,'0');});
+}
+setInterval(tick,1000);tick();
+
+/* Carousel focus + dots */
+var car=$('car'),cards=car.children,dots=$('dots').children;
+function focusCard(){
+  var mid=car.scrollLeft+car.clientWidth/2,best=0,bd=1e9;
+  for(var i=0;i<cards.length;i++){var c=cards[i],d=Math.abs(c.offsetLeft+c.offsetWidth/2-mid);if(d<bd){bd=d;best=i;}}
+  for(i=0;i<cards.length;i++){cards[i].classList.toggle('on',i===best);dots[i].classList.toggle('on',i===best);}
+}
+car.addEventListener('scroll',focusCard,{passive:true});window.addEventListener('resize',focusCard);focusCard();
+
+/* Copy address */
+document.querySelectorAll('[data-copy]').forEach(function(b){
+  b.onclick=function(){
+    var t=b.getAttribute('data-copy'),done=function(){var o=b.textContent;b.textContent='Copied ✓';setTimeout(function(){b.textContent=o;},1800);};
+    try{navigator.clipboard.writeText(t).then(done,fb);}catch(e){fb();}
+    function fb(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy');}catch(e){}a.remove();done();}
+  };
+});
+</script>
+</body>
+</html>
